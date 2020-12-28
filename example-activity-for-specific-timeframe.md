@@ -16,9 +16,9 @@ The reward:
       mutation {
         createReward (
           input: {
-            name: "Hackweek Star"
+            name: "Hacktober Fest Star"
             category: "badge"
-            description: "You have contributed to at least 4 projects during Hacktober."
+            description: "You have contributed to at least 4 projects during Hacktober Fest."
             imageUrl: "https://www.your-image.com/with-a-badge.svg"
           }
         ) {
@@ -35,7 +35,7 @@ The action
 ```
       mutation {
         createAction (
-          name: "hackweek-contributor"
+          name: "hacktoberfest-contributor"
           value: 1
         ) {
           action {
