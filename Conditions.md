@@ -22,4 +22,4 @@ Let's see some examples:
 
 For a rule to be valid **ALL conditions** must be true.
 
-You can not query conditions directly.
+You can not query conditions directly but only as part of Rules.
