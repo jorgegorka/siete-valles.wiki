@@ -6,7 +6,7 @@
 
 [**Actions**](https://source.xing.com/jorge-alvarez/gamification/wiki/Actions) - What a receiver needs to do in order to gain a reward, like clicking a button, downloading a file or watching a video.
 
-[**Rules**](https://source.xing.com/jorge-alvarez/gamification/wiki/Rules) - Contain 1 ore more conditions that a receiver needs to complete in order to gain that reward.
+[**Rules**](https://source.xing.com/jorge-alvarez/gamification/wiki/Rules) - A rule is a collection of one or more conditions that a receiver needs to complete in order to gain the reward associated with the rule.
 
 [**Conditions**](https://github.com/jorgegorka/gamification/wiki/Conditions) - The logic that will determine if a rule has been fulfilled.  All conditions need to be fulfilled for a rule to be completed.
 
