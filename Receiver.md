@@ -1,6 +1,6 @@
 # Receivers
 
-Link your users with this application. Probably the first thing you want to do is to create as many receivers as users you want to gamify.
+The main goal of receivers is to help you link your users (externalId) with this application. When you register an activity you send your externalId (if the id does not exist it will a new receiver will be created automatically) so you can easily match receivers to your users.
 
 ### Fields
 
