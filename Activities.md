@@ -10,7 +10,7 @@ Example of creating an activity:
 mutation {
         createActivity (
           receiverId: "externalId"
-          actionId: "activityId"
+          eventId: "eventId"
           value: 17
         ) {
           activity {
@@ -23,13 +23,13 @@ mutation {
 
 If the id of the user does not exist (externalId) it will be created automcatically.
 
-Value is optional. If you provide a value it will override the one of the actionId.
+Value is optional. If you provide a value it will override the one from the event.
 
 
 ```
       query {
         activities(startsAt: "", endsAt: "") {
-          action {
+          event {
             name
           }
           receiver {
