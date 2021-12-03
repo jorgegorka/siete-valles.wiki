@@ -2,7 +2,7 @@
 
 [**Receivers**](https://github.com/jorgegorka/siete-valles/wiki/Receiver) - The users that receive achievements via activities.
 
-[**Rewards**](https://github.com/jorgegorka/siete-valles/wiki/Rewards) - Prizes a receiver can win (badges and/or levels). Receivers gain rewards when the rule(s) to gain that reward is completed.
+[**Rewards**](https://github.com/jorgegorka/siete-valles/wiki/Rewards) - Prizes a receiver can win (badges and/or levels). Receivers gain rewards when the rule(s) associated to obtain that reward are completed.
 
 [**Events**](https://github.com/jorgegorka/siete-valles/wiki/Events) - What a receiver needs to do in order to gain a reward, like clicking a button, downloading a file or watching a video.
 
